@@ -1,10 +1,14 @@
 export default {
     fetch(request, env, ctx) {
         return new Response(
-            "ageotherplanet is LIVE 🚀",
+            JSON.stringify({
+                status: "success",
+                message: "ageotherplanet backend is LIVE 🚀"
+            }),
             {
                 headers: {
-                    "content-type": "text/plain"
+                    "Content-Type": "application/json",
+                    "Access-Control-Allow-Origin": "*"
                 }
             }
         );
